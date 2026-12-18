@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="442" viewBox="0 0 900 442">
+<rect width="900" height="442" fill="#0a0e14"/>
+<text x="36" y="48" font-family="sans-serif" font-size="26" font-weight="bold" fill="#f2f6fa">ARA 1557 — NGO Compliance Notebook</text>
+<text x="36" y="102" font-family="sans-serif" font-size="16" fill="#dbe7f0">Data protection register</text>
+<rect x="330" y="84" width="380" height="20" rx="10" fill="#ffffff22"/>
+<rect x="330" y="84" width="380" height="20" rx="10" fill="#34d399"/>
+<text x="725" y="102" font-family="sans-serif" font-size="15" fill="#a8b6c4">policies · done</text>
+<text x="36" y="146" font-family="sans-serif" font-size="16" fill="#dbe7f0">Annual accounts filed</text>
+<rect x="330" y="128" width="380" height="20" rx="10" fill="#ffffff22"/>
+<rect x="330" y="128" width="380" height="20" rx="10" fill="#34d399"/>
+<text x="725" y="146" font-family="sans-serif" font-size="15" fill="#a8b6c4">finance · done</text>
+<text x="36" y="190" font-family="sans-serif" font-size="16" fill="#dbe7f0">Board minutes signed</text>
+<rect x="330" y="172" width="380" height="20" rx="10" fill="#ffffff22"/>
+<rect x="330" y="172" width="380" height="20" rx="10" fill="#34d399"/>
+<text x="725" y="190" font-family="sans-serif" font-size="15" fill="#a8b6c4">governance · done</text>
+<text x="36" y="234" font-family="sans-serif" font-size="16" fill="#dbe7f0">Safeguarding policy review</text>
+<rect x="330" y="216" width="380" height="20" rx="10" fill="#ffffff22"/>
+<rect x="330" y="216" width="57" height="20" rx="10" fill="#34d399"/>
+<text x="725" y="234" font-family="sans-serif" font-size="15" fill="#a8b6c4">policies · todo · 3d ove</text>
+<text x="36" y="278" font-family="sans-serif" font-size="16" fill="#dbe7f0">Donor report published</text>
+<rect x="330" y="260" width="380" height="20" rx="10" fill="#ffffff22"/>
+<rect x="330" y="260" width="209" height="20" rx="10" fill="#34d399"/>
+<text x="725" y="278" font-family="sans-serif" font-size="15" fill="#a8b6c4">transparency · doing · d</text>
+<text x="36" y="322" font-family="sans-serif" font-size="16" fill="#dbe7f0">Volunteer agreements updated</text>
+<rect x="330" y="304" width="380" height="20" rx="10" fill="#ffffff22"/>
+<rect x="330" y="304" width="57" height="20" rx="10" fill="#34d399"/>
+<text x="725" y="322" font-family="sans-serif" font-size="15" fill="#a8b6c4">people · todo · due in 1</text>
+<text x="36" y="366" font-family="sans-serif" font-size="16" fill="#dbe7f0">Tax exemption renewal</text>
+<rect x="330" y="348" width="380" height="20" rx="10" fill="#ffffff22"/>
+<rect x="330" y="348" width="209" height="20" rx="10" fill="#34d399"/>
+<text x="725" y="366" font-family="sans-serif" font-size="15" fill="#a8b6c4">finance · doing · due in</text>
+<text x="36" y="410" font-family="sans-serif" font-size="16" fill="#dbe7f0">Assembly notice sent</text>
+<rect x="330" y="392" width="380" height="20" rx="10" fill="#ffffff22"/>
+<rect x="330" y="392" width="57" height="20" rx="10" fill="#34d399"/>
+<text x="725" y="410" font-family="sans-serif" font-size="15" fill="#a8b6c4">governance · todo · due </text>
+</svg>
