@@ -1,0 +1,52 @@
+{
+  "items": [
+    {
+      "name": "Annual accounts filed",
+      "area": "finance",
+      "status": "done",
+      "due_in_days": -40
+    },
+    {
+      "name": "Board minutes signed",
+      "area": "governance",
+      "status": "done",
+      "due_in_days": -12
+    },
+    {
+      "name": "Donor report published",
+      "area": "transparency",
+      "status": "doing",
+      "due_in_days": 6
+    },
+    {
+      "name": "Safeguarding policy review",
+      "area": "policies",
+      "status": "todo",
+      "due_in_days": -3
+    },
+    {
+      "name": "Tax exemption renewal",
+      "area": "finance",
+      "status": "doing",
+      "due_in_days": 21
+    },
+    {
+      "name": "Volunteer agreements updated",
+      "area": "people",
+      "status": "todo",
+      "due_in_days": 12
+    },
+    {
+      "name": "Data protection register",
+      "area": "policies",
+      "status": "done",
+      "due_in_days": -60
+    },
+    {
+      "name": "Assembly notice sent",
+      "area": "governance",
+      "status": "todo",
+      "due_in_days": 30
+    }
+  ]
+}
